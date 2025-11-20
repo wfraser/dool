@@ -918,7 +918,7 @@ class dool_cpu_adv(dool_cpu):
 class dool_disk(dool):
     def __init__(self):
         self.nick = ('read', 'writ')
-        self.type = 'b'
+        self.type = 'd'
         self.cols = 2
         self.open('/proc/diskstats')
 
